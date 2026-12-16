@@ -5,6 +5,7 @@ package bowling;
  * @author rbastide
  */
 public interface IPartieMultiJoueurs {
+	// test
 	
 	/**
 	 * Démarre une nouvelle partie pour un groupe de joueurs
